@@ -80,7 +80,7 @@ hw2-beejalsangani/
 
 ## Video Walkthrough
 
-_Link to be added after recording_
+https://youtu.be/kyvljNJnOcY
 
 ---
 
